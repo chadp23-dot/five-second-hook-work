@@ -1,5 +1,5 @@
 {
   "name": "five-second-hook-work",
   "compatibility_date": "2026-12-04",
-  "assets": { "directory": "." }
+  "assets": { "directory": ".", "not_found_handling": "single-page-application" }
 }
