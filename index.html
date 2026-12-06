@@ -318,6 +318,89 @@
       }
       .lb-close:hover,.lb-close:focus-visible{background:var(--gold-soft);}
 
+      /* Case study */
+      .case-card{
+        background:var(--navy);
+        border-radius:26px;
+        padding:42px 28px 40px;
+        color:#fff;
+        box-shadow:0 18px 40px rgba(10,18,62,.30);
+      }
+      .case-lead{
+        margin:0 auto 14px;
+        max-width:620px;
+        font-size:clamp(20px,5vw,26px);
+        line-height:1.35;
+        font-weight:900;
+        letter-spacing:-.01em;
+      }
+      .case-sub{
+        margin:0 auto 30px;
+        max-width:560px;
+        font-size:17px;
+        line-height:1.55;
+        font-weight:600;
+        color:#dbe1ff;
+      }
+      .case-steps{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:12px;
+        margin:0 auto 30px;
+        max-width:760px;
+        text-align:center;
+      }
+      .case-step{
+        background:rgba(255,255,255,.08);
+        border:1.5px solid rgba(255,255,255,.18);
+        border-radius:18px;
+        padding:18px 16px 16px;
+      }
+      .case-step .step-num{
+        display:block;
+        margin:0 0 8px;
+        font-size:11.5px;
+        font-weight:900;
+        letter-spacing:.26em;
+        color:var(--gold-soft);
+      }
+      .case-step .step-name{
+        display:block;
+        font-size:19px;
+        font-weight:900;
+        line-height:1.15;
+        color:#fff;
+      }
+      .case-step .step-desc{
+        display:block;
+        margin:8px 0 0;
+        font-size:14.5px;
+        line-height:1.5;
+        font-weight:600;
+        color:#c6cdf5;
+      }
+      .case-arrow{
+        font-size:22px;
+        font-weight:900;
+        line-height:1;
+        color:var(--gold);
+        align-self:center;
+        justify-self:center;
+        transform:rotate(90deg);
+      }
+      @media (min-width:720px){
+        .case-steps{grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:stretch;}
+        .case-arrow{transform:none;}
+      }
+      .case-close{
+        margin:0 auto 24px;
+        max-width:520px;
+        font-size:16.5px;
+        line-height:1.5;
+        font-weight:700;
+        color:#fff;
+      }
+
       /* Closer */
       .closer{
         margin-top:64px;
@@ -671,6 +754,43 @@
             </div>
           </article>
 
+        </div>
+      </section>
+
+      <section aria-labelledby="case-title">
+        <p class="sec-kicker">CASE STUDY</p>
+        <h2 class="sec-title" id="case-title">Lady Grinchmas at 75</h2>
+        <div class="sec-rule" aria-hidden="true"></div>
+        <div class="case-card">
+          <p class="case-lead">It did not start with a website. It started with just some information.</p>
+          <p class="case-sub">A surprise 75th birthday pajama party. A few details in a message, the date, the times, and the plan for the night. Watch what those details became, one step at a time.</p>
+          <div class="case-steps">
+            <div class="case-step">
+              <span class="step-num">STEP ONE</span>
+              <span class="step-name">Information</span>
+              <span class="step-desc">The plain details she sent over, nothing fancy.</span>
+            </div>
+            <span class="case-arrow" aria-hidden="true">&rarr;</span>
+            <div class="case-step">
+              <span class="step-num">STEP TWO</span>
+              <span class="step-name">Flyer</span>
+              <span class="step-desc">Those details became a flyer worth sharing.</span>
+            </div>
+            <span class="case-arrow" aria-hidden="true">&rarr;</span>
+            <div class="case-step">
+              <span class="step-num">STEP THREE</span>
+              <span class="step-name">Video</span>
+              <span class="step-desc">The flyer came to life as a video invite.</span>
+            </div>
+            <span class="case-arrow" aria-hidden="true">&rarr;</span>
+            <div class="case-step">
+              <span class="step-num">STEP FOUR</span>
+              <span class="step-name">Website</span>
+              <span class="step-desc">Then it all became a website guests could open and use.</span>
+            </div>
+          </div>
+          <p class="case-close">See the whole progression from beginning to end, and walk through the finished website yourself.</p>
+          <a class="btn btn-gold" href="https://5secondhook.com/case-study">See the case study</a>
         </div>
       </section>
 
